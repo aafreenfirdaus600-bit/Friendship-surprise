@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Friendship Day!</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #f9d3ff, #f3ffe1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3rem;
+      color: #ff69b4;
+      margin-bottom: 10px;
+      animation: popIn 1s ease-in-out;
+    }
+    p {
+      font-size: 1.5rem;
+      color: #333;
+      max-width: 600px;
+      margin: 10px;
+      animation: fadeIn 2s ease;
+    }
+    .heart {
+      font-size: 2rem;
+      color: red;
+      animation: beat 1s infinite alternate;
+    }
+    #surprise {
+      display: none;
+      margin-top: 30px;
+    }
+    button {
+      padding: 10px 20px;
+      background: #ff69b4;
+      color: white;
+      border: none;
+      font-size: 1.2rem;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    button:hover {
+      background: #ff1493;
+    }
+    img {
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #ccc;
+      margin-top: 20px;
+    }
+    @keyframes beat {
+      to {
+        transform: scale(1.2);
+      }
+    }
+    @keyframes popIn {
+      from {
+        transform: scale(0.5);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Happy Friendship Day! <span class="heart">❤️</span></h1>
+  <p>Dear MARYAM,</p>
+  <p>You are one of the most amazing people in my life. Thank you for always being there through thick and thin. I made this small surprise just for you!</p>
+
+  <button onclick="revealSurprise()">Click for a Surprise 🎁</button>
+
+  <div id="surprise">
+    <p>You bring so much joy and laughter into my life. I cherish every moment we’ve spent together!</p>
+    <img src="data:image/jpeg;base64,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" alt="Surprise Photo">
+  </div>
+
+  <script>
+    function revealSurprise() {
+      document.getElementById('surprise').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
